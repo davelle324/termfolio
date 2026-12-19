@@ -19,6 +19,11 @@ export const CONTENT = {
   pinnedRepos: [] as string[],
   apps: [
     {
+      name: "cook-book",
+      url: "https://cook-book.davelle.dev",
+      description: "Personal cookbook to keep track of all my recipes.",
+    },
+    {
       name: "ai-digest",
       url: "https://ai-digest.davelle.dev",
       description: "Gives a daily update of whats new in AI. Email digest daily/weekly optional!",
